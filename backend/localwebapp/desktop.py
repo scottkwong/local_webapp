@@ -67,7 +67,7 @@ class JsApi:
         if folder.exists() and folder.is_dir():
             if self._on_folder_selected:
                 return self._on_folder_selected(folder)
-            return {"cancelled": False, "path": str(folder)}
+            return {"cancelled": False, "root": str(folder)}
         return {"cancelled": True}
 
     def reveal_in_file_manager(self, file_path: str) -> dict:
